@@ -15,11 +15,6 @@
   <img src="https://img.shields.io/badge/Open%20to-QA%2FQC%20%26%20Inspection%20roles-0d1117?style=flat-square&logo=checkmarx&logoColor=a78bfa" alt="Open to roles"/>
 </p>
 
-<!-- ═══════════════════════════  GITSKINS HERO  ═══════════════════════════ -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=Danger-Khan&theme=dracula&style=aura" alt="GitSkins profile hero" width="100%"/>
-</p>
-
 ## 🐉 About me
 
 - 🔬 **Research Assistant** at **UET Peshawar** — GIS, remote sensing, machine learning and deep learning
@@ -30,16 +25,6 @@
 - 📦 Led a **UAV inventory-control** project that cut inspection time by **25%**
 - 🏅 **BSc Industrial Engineering**, UET Peshawar — CGPA **3.75 / 4.00**
 - 🎮 Off the clock: gaming and educational electronics as **Danger Khan**
-
-## 📊 GitHub at a glance
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=Danger-Khan&theme=dracula&style=aura" alt="GitSkins stats" width="49%"/>
-  <img src="https://www.gitskins.com/api/section/stack?username=Danger-Khan&theme=dracula&style=aura" alt="GitSkins stack" width="49%"/>
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=Danger-Khan&theme=dracula&style=aura" alt="GitSkins activity heatmap" width="100%"/>
-</p>
 
 ## 🛠️ Tools I use
 
