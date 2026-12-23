@@ -26,6 +26,43 @@
 - 🏅 **BSc Industrial Engineering**, UET Peshawar — CGPA **3.75 / 4.00**
 - 🎮 Off the clock: gaming and educational electronics as **Danger Khan**
 
+<p align="center">
+  <img src="assets/highlights.webp" alt="Highlights: CGPA 3.75 out of 4.00 in BSc Industrial Engineering; 25% less inspection time with UAV stock counts; 1.75 mm 3D-printing filament from waste bottles; offline apps that work on site with no internet" width="100%"/>
+</p>
+
+## ⭐ Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Danger-Khan/HSE-App"><img src="assets/hse.webp" alt="HSE Check app: crew record, daily roll call and landslide stop-work screens" width="100%"/></a>
+      <br/><b><a href="https://github.com/Danger-Khan/HSE-App">HSE Check</a></b>
+      <br/>Offline PPE roll call with photos, landslide watch and PDF reports for construction sites.
+      <br/><sub>JavaScript · Capacitor</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Danger-Khan/DumperTicket"><img src="assets/dumper.webp" alt="Dumper Ticket app: monthly report, site exit and saved ticket screens" width="100%"/></a>
+      <br/><b><a href="https://github.com/Danger-Khan/DumperTicket">Dumper Ticket</a></b>
+      <br/>Two offline apps that record every dumper trip with signed QR tickets.
+      <br/><sub>Flutter · Ed25519</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Danger-Khan/Atlas_A0"><img src="assets/atlas.webp" alt="AtlasA0 sample map sheet of Peshawar with hospitals and schools" width="100%"/></a>
+      <br/><b><a href="https://github.com/Danger-Khan/Atlas_A0">AtlasA0</a></b>
+      <br/>Print-ready and GIS-ready maps of Pakistan, from country level down to cities.
+      <br/><sub>Python · OpenStreetMap</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://danger-khan.github.io/Living-World/"><img src="assets/world.webp" alt="Living World: 3D city, river, village and mountains" width="100%"/></a>
+      <br/><b><a href="https://danger-khan.github.io/Living-World/">Living World (live demo)</a></b>
+      <br/>A real-time 3D city, village and coast in the browser. <a href="https://github.com/Danger-Khan/Living-World">Code</a>
+      <br/><sub>JavaScript · WebGL</sub>
+    </td>
+  </tr>
+</table>
+
 ## 🛠️ Tools I use
 
 <p align="center">
@@ -42,14 +79,10 @@
   <img src="https://img.shields.io/badge/QGIS%20%7C%20ArcGIS-0d1117?style=for-the-badge&logo=qgis&logoColor=60a5fa" alt="QGIS and ArcGIS"/>
 </p>
 
-## 🚀 Projects
+## 🚀 More projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| 🦺 [**HSE-App**](https://github.com/Danger-Khan/HSE-App) | Offline PPE roll call, landslide watch and PDF reports for construction sites | JavaScript · Capacitor |
-| 🚛 [**DumperTicket**](https://github.com/Danger-Khan/DumperTicket) | Offline dumper trip tickets with signed QR codes | Flutter |
-| 🗺️ [**Atlas_A0**](https://github.com/Danger-Khan/Atlas_A0) | Print-ready and GIS-ready maps of Pakistan from OpenStreetMap | Python · GIS |
-| 🌍 [**Living-World**](https://danger-khan.github.io/Living-World/) | Real-time 3D world in the browser ([code](https://github.com/Danger-Khan/Living-World)) | JavaScript · WebGL |
 | 🌦️ [**Weather-Station**](https://github.com/Danger-Khan/Weather-Station) | ESP8266 weather station with a live dashboard and Android app | Arduino · Kotlin |
 | 🧵 [**JTC Tailoring ERP**](https://github.com/Danger-Khan/JTC-Tailoring-ERP-APP) | ERP app for managing and tracking a tailoring shop | Python |
 | ♻️ **rPETG Filament Recycler** · PCSIR | Bottle-to-filament extruder with thermal zones and an automated puller | Hardware · Thermal control |
